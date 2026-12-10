@@ -1,0 +1,18 @@
+[
+  {
+    "customerId": "CUS1796745706371",
+    "name": "Ayush",
+    "phone": "9627932192",
+    "passwordSalt": "c141c77e1cc7bfc132a65f0a29957c3d",
+    "passwordHash": "80aaff641161162598719c48890b9a95edf78be8dbbe97f9ff0a8087aae97facfc8017f2284ef09b1f600d38ba8e0a29bf71586e51cc6997a79fa9dcb5ef343b",
+    "createdAt": "2026-12-08T16:01:46.371Z"
+  },
+  {
+    "customerId": "CUS1796746890474",
+    "name": "Aditya Gangwar",
+    "phone": "9720400364",
+    "passwordSalt": "e2d31afb5c7ed50183b8115d9783daeb",
+    "passwordHash": "0edbcaa4fc6d4f73ea60892c9d3d61b327582605c10f9eb9979787aa4ec253f4db4cee75058fcf0333f7fa9cf565bd9a24497ec05caa35a182ae60385134c317",
+    "createdAt": "2026-12-08T16:21:30.475Z"
+  }
+]
